@@ -22,4 +22,10 @@
   <img src="heart.svg" width="220" height="32" />
 </p>
 
+<!-- BIO IMAGE (Centered below everything) -->
+<br />
+<p>
+  <img src="https://github.com/honeydewbites/honeydewbites/blob/f189722c07edccac07a82d879d7fc30d0ccaa625/Untitled467_20261215165104.png" width="860" alt="Bio" />
+</p>
+
 </div>
