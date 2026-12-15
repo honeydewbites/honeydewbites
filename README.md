@@ -1,4 +1,13 @@
 <div align="center">
+<!-- TOP NAVIGATION LINKS -->
+<p>
+  <a href="https://kittybunny.straw.page/">lover</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://honeydewmess.atabook.org/">新book</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://honeydewbites.carrd.co/">intro</a>
+</p>
+<br />
 
 <!-- ROW 1: Picture 1 | "reminiscence" | Picture 2 -->
 <p>
